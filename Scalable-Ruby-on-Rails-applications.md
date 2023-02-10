@@ -1,5 +1,3 @@
-# Scalable Ruby on Rails applications
-
 Scalable Ruby on Rails applications refer to the ability of a Rails application to handle an increased amount of traffic or user requests without experiencing a significant drop in performance. To achieve this, various techniques and strategies can be employed, including:
 
   1. **Caching:** By using caching techniques like fragment caching, action caching and page caching, you can reduce the amount of database queries and time required to generate a response.
@@ -15,7 +13,7 @@ Scalable Ruby on Rails applications refer to the ability of a Rails application 
 By using a combination of these techniques, you can create a scalable Ruby on Rails application that can handle increased traffic levels without sacrificing performance.
 
 
-## Caching
+# Caching
 
 
 Caching in a Ruby on Rails application can help to improve the performance of the application by reducing the number of database queries that need to be executed. Here's an example of how caching could be implemented in a Rails application:
@@ -41,7 +39,7 @@ Caching in a Ruby on Rails application can help to improve the performance of th
 By using caching in your Rails application, you can reduce the load on your database server and improve the performance of your application, especially for frequently requested data. Just be careful to consider the trade-offs between caching and freshness of data, and to invalidate the cache as needed when the data changes.
 
 
-## Load balancing
+# Load balancing
 
 
 Load balancing in Ruby on Rails applications can be implemented in several ways, including:
@@ -57,7 +55,7 @@ Regardless of the method used, the key to implementing load balancing is to ensu
 It's also important to monitor the performance of the application and the load balancer to ensure that traffic is being distributed evenly and that the system is functioning as expected.
 
 
-### Nginx as a reverse proxy server
+## Nginx as a reverse proxy server
 
 Implement load balancing in a Ruby on Rails application using Nginx as the reverse proxy server:
 
@@ -91,7 +89,7 @@ With this configuration, Nginx will listen on port 80 and distribute incoming re
 Note that this is just a simple example and there are many other configurations and options that you can use to customize the load balancing behavior of Nginx. The exact configuration you use will depend on your specific requirements and the resources available to you.
 
 
-## Database optimization
+# Database optimization
 
 Database optimization techniques that can be used in a Ruby on Rails application:
 
@@ -120,7 +118,7 @@ Database optimization techniques that can be used in a Ruby on Rails application
 By using a combination of these techniques, you can significantly improve the performance of your Rails application's database queries and reduce the load on your database server.
 
 
-## Auto-scaling
+# Auto-scaling
 
 Auto-scaling in Ruby on Rails involves automatically increasing or decreasing the number of application servers based on demand, in order to ensure that there are enough resources to handle the traffic. Here is an example of how auto-scaling could be implemented using AWS Elastic Beanstalk:
 
