@@ -1,0 +1,1 @@
+![System Design - A scalable Rails app](https://github.com/trangtungn/dockerize-rails-app/blob/main/drkiq/public/images/system-design.jpeg)
