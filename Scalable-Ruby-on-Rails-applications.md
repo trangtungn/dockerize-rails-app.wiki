@@ -28,7 +28,7 @@ Caching in a Ruby on Rails application can help to improve the performance of th
 
           config.cache_store = :memory_store
 
-  - Use `memcached`
+  - Use `memcached`, caching full pages, caching fragments are all supported
 
         # Gemfile
         gem 'dalli`
