@@ -18,9 +18,29 @@ By using a combination of these techniques, you can create a scalable Ruby on Ra
 
 Caching in a Ruby on Rails application can help to improve the performance of the application by reducing the number of database queries that need to be executed. Here's an example of how caching could be implemented in a Rails application:
 
-  1. Add the cache store: To use caching in Rails, you need to add a cache store to your application. The most common cache stores are file_store, memory_store, and mem_cache_store. You can add a cache store to your application by adding the following to your config/environments/production.rb file:
+  1. Add the cache store: To use caching in Rails, you need to add a cache store to your application. The most common cache stores are:
+
+      - `file_store`,
+      - `memory_store`,
+      - and `mem_cache_store`.
+
+      You can add a cache store to your application by adding the following to your `config/environments/production.rb` file:
 
           config.cache_store = :memory_store
+
+  - Use `memcached`
+
+        # Gemfile
+        gem 'dalli`
+
+        # application.rb
+        config.cache_store = :mem_cache_store, 'localhost:11211' # host & port of Memcached server
+
+        # Write data to cache
+        Rails.cache.write('my_key', 'my_value')
+
+        # Read from cache
+        Rails.cache.read('my_key')
 
   2. Cache database queries: To cache the results of database queries, you can use the cache method on a query:
 
