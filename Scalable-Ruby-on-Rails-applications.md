@@ -54,6 +54,8 @@ Caching in a Ruby on Rails application can help to improve the performance of th
             <%= render @posts %>
           <% end %>
 
+  4. `CDN` to serve your media and static content. E.g. Cloudflare
+
       In this example, the contents of the cache block will be cached in the cache store, and subsequent requests for the same data will be served from the cache, instead of being re-rendered.
 
 By using caching in your Rails application, you can reduce the load on your database server and improve the performance of your application, especially for frequently requested data. Just be careful to consider the trade-offs between caching and freshness of data, and to invalidate the cache as needed when the data changes.
